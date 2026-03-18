@@ -1,6 +1,7 @@
 VOWELS = {"а", "е", "ё", "и", "о", "у", "ы", "э", "ю", "я"}
 PUNCTUATION = """.,!?;:'"()-[]{}<>@#$%^&*|/\\`~+=_"""
 NUMBERS = "1234567890"
+
 def get_text():
     return input("Введите текст для анализа:").lower()
 
@@ -29,11 +30,8 @@ def count_word_occurrences(words):
 
 def print_results(words_count, longest_word, vowels_count, occurrences):
     print(f"\nКоличество слов в тексте: {words_count}")
-
     print(f"Самое длинное слово: \"{longest_word}\" ({len(longest_word)} символов)")
-
     print(f"Количество гласных букв: {vowels_count}")
-
     print("\nВхождения каждого слова:")
 
     for word, count in occurrences.items():
